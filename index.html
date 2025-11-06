@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Result Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to SRMS</h1>
+    <div class="roles">
+      <a href="student-login.html" class="role-card">Student</a>
+      <a href="teacher-login.html" class="role-card">Teacher</a>
+      <a href="admin-login.html" class="role-card">Admin</a>
+    </div>
+  </div>
+  <footer class="footer-notification">
+    2025 Student Result Management System. Stay updated!  -- designed by U A Karthikeya
+  </footer>
+  <style>
+    @keyframes slideUpDown {
+      0%, 100% {
+        transform: translateY(100%);
+        opacity: 0;
+      }
+      50% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .footer-notification {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background-color: #2c3e50;
+      color: #ecf0f1;
+      text-align: center;
+      padding: 12px 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-weight: 600;
+      animation: slideUpDown 6s ease-in-out infinite;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+      user-select: none;
+      z-index: 1000;
+    }
+  </style>
+
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
